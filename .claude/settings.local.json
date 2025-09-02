@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.bepinex.dev)",
+      "WebFetch(domain:harmony.pardeike.net)",
+      "Bash(dotnet build:*)",
+      "Read(/mnt/c/**)",
+      "Read(/mnt/c/Program Files (x86)/Steam/steamapps/common/**)",
+      "Read(/mnt/c/Program Files (x86)/Steam/steamapps/common/PEAK/PEAK_Data/Managed/**)",
+      "Read(/mnt/c/Program Files (x86)/Steam/steamapps/common/PEAK/PEAK_Data/Managed/**)",
+      "Bash(unzip:*)",
+      "Bash(dotnet --version)",
+      "Bash(mcs:*)",
+      "Bash(mono:*)",
+      "Bash(sudo apt:*)",
+      "Bash(sudo apt install:*)",
+      "Read(/mnt/c/Program Files (x86)/Steam/steamapps/common/PEAK/PEAK_Data/Managed/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
